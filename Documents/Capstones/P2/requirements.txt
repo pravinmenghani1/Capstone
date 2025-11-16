@@ -1,0 +1,17 @@
+# Requirements file - This lists all the tools our program needs
+# Think of this like a shopping list for computer programs
+
+# Gradio - Creates the website interface (the buttons and forms users see)
+gradio>=4.0.0
+
+# OpenAI - Connects to OpenAI's AI to create images (compatible version)
+openai==0.28.1
+
+# Pillow - Helps us work with images (resize, save, display)
+Pillow>=9.0.0
+
+# Requests - Downloads images from the internet
+requests>=2.28.0
+
+# Additional helpful packages
+numpy>=1.21.0  # Helps with number calculations
